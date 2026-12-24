@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gestionnaire d'Inscription</title>
+    <link
+      rel="stylesheet"
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css"> 
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <b>Gestionnaire <span>d'Inscription</span></b>
+      <a href="#accueil" class="active">Accueil</a>
+<a href="#activites">Activités</a>
+<a href="#participants">Participants</a>
+<a href="#apropos">À propos</a>
+    </nav>
+    <header>
+      <h1>Inscrivez-vous à nos activités !</h1>
+      <p>Découvrez nos événements et inscrivez-vous facilement.</p>
+    </header>
+    <section>
+      <h2>★ Nos Activités</h2>
+      <div class="cards">
+        <p><b>🎬 Festival du Film</b><br />12 Janvier 2027<br />Culture</p>
+        <p><b>🏆 Tournoi de Jeux</b><br />25 Janvier 2027<br />Sport</p>
+        <p><b>🎵 Concert Live</b><br />02 Février 2027<br />Musique</p>
+      </div>
+    </section>
+    <section>
+      <h2>📊 Résumé</h2>
+      <p class="resume">👥 <b id="total">0</b> Inscription(s) au total</p>
+    </section>
+
+    <section>
+      <h2>✏️ Formulaire d'inscription</h2>
+      <form id="form">
+        <input id="nom" placeholder="Votre nom..." required />
+        <input
+          id="age"
+          type="number"
+          min="1"
+          max="120"
+          placeholder="Votre âge..."
+          required
+        />
+        <select id="activite" required>
+          <option value="">Choisir une activité...</option>
+          <option>Festival du Film</option>
+          <option>Tournoi de Jeux</option>
+          <option>Concert Live</option>
+        </select>
+        <button>✓ S'inscrire</button>
+      </form>
+    </section>
+    <section>
+      <h2>🔍 Rechercher un participant</h2>
+      <form>
+        <input id="search" placeholder="Entrez un nom..." />
+      </form>
+    </section>
+
+    <section>
+      <h2>☰ Liste des inscriptions</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Nom</th>
+            <th>Âge</th>
+            <th>Activité</th>
+            <th>Date d'inscription</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="list"></tbody>
+      </table>
+    </section>
+      <footer id="apropos">Gestionnaire d'Inscription © 2026</footer>
+    <script src="test.js"></script>
+  </body>
+</html>
