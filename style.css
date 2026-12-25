@@ -48,7 +48,7 @@ header {
   padding: 32px;
   border-radius: 10px;
   color: white;
-  background: url("image/banner.png") right / cover;
+  background: url("banner.png") right / cover;
 }
 
 section {
